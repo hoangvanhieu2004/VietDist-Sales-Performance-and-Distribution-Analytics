@@ -1,6 +1,6 @@
 ![VietDist Sales Performance Dashboard](images/Tong_quan_kinh_doanh.png)
 
-# 📊 VietDist Sales Performance & Distribution Analytics | Python, PostgreSQL & Power BI
+# 📊 Sales & Distribution Performance Analytics | SQL, Power BI
 
 _Theo dõi hiệu suất bán hàng so với chỉ tiêu và sức khoẻ kênh phân phối cho một công ty phân phối hàng tiêu dùng (FMCG)._
 

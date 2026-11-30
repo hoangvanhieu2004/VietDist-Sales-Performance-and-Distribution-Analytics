@@ -248,10 +248,11 @@ Số liệu năm 2024, khi không chọn bộ lọc.
 
 👉🏻 Dựa trên các phân tích trên, đề xuất cho **Ban Giám đốc, phòng Kinh doanh và phòng Phân phối**:
 
-📌 Key Takeaways:
-✔️ **Chỉ tiêu đang đặt quá cao so với thực tế** (hoàn thành ~50% ở mọi tháng, cả v1 và v2). Cần rà lại cách đặt chỉ tiêu; trong lúc chờ, đánh giá nhân viên bằng xếp hạng và xu hướng.
-✔️ **Kênh phân phối có hai điểm nghẽn:** Fill Rate 34,4% và 14 nhà phân phối không đặt hàng 30 ngày. Đây là hai việc cần xử lý trước.
-✔️ **Doanh thu tập trung ở nhóm khách lớn** (Top 20 ≈ 26%) trong khi 311 khách đã churn: cần chương trình chăm sóc khách lớn và kéo lại khách churn.
+| # | Key Insight | Recommendation | Bộ phận |
+|---|---|---|---|
+| 1 | **Chỉ tiêu đặt quá cao so với thực tế**: hoàn thành ~50% ở mọi tháng, cả v1 và v2 | Rà lại cách đặt chỉ tiêu; trong lúc chờ, đánh giá nhân viên bằng xếp hạng và xu hướng | Ban Giám đốc, phòng Kế hoạch |
+| 2 | **Kênh phân phối có hai điểm nghẽn**: Fill Rate 34,4% và 14 nhà phân phối không đặt hàng 30 ngày | Xử lý Fill Rate và liên hệ nhà phân phối bị cảnh báo trước tiên | Phòng Phân phối |
+| 3 | **Doanh thu tập trung ở khách lớn** (Top 20 ≈ 26%) trong khi 311 khách đã churn | Chăm sóc riêng khách lớn, chạy chương trình kéo lại khách churn | Phòng Kinh doanh |
 
 **Hạn chế:** dữ liệu chỉ có năm 2024 nên chưa so được cùng kỳ hay dự báo; không có dữ liệu tồn kho, hiệu quả khuyến mãi và chỉ tiêu nhà phân phối; RLS dùng role tĩnh; pipeline còn chạy tay. Chi tiết: [docs/assumptions_log.md](docs/assumptions_log.md).
 
